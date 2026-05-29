@@ -22,7 +22,7 @@
     "@leafygreen-ui/tabs": "^13.1.0",
     "@leafygreen-ui/tokens": "^2.11.0",
     "@leafygreen-ui/typography": "^19.3.0",
-    "axios": "^1.15.2",
+    "axios": "^1.16.0",
     "dotenv": "^16.4.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
